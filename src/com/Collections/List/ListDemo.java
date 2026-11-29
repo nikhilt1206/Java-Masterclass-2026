@@ -1,7 +1,5 @@
 package com.Collections.List;
-
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 public class ListDemo {
@@ -29,6 +27,6 @@ public class ListDemo {
         //explicitly has to do type casting
         int x = (Integer)al.get(0);
         System.out.println("x: "+x);
-        //Inorder to make sure we need not have to do explicit type casting + type safe - we have to use Generics
+        //Inorder to make sure that we need not have to do explicit type casting + type safe - we have to use Generics
     }
 }
