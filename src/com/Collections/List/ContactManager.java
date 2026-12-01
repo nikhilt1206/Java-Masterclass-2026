@@ -20,6 +20,66 @@ public class ContactManager {
     }
 
     public void showAllContacts(){
+        for(Contact data : contactList){
+            System.out.println(data.getName()+"\t"+data.getContactNumber());
+        }
+    }
 
+    public void searchContact(String nameOrContactNumber){
+        int contactFoundIndex=-1;
+        Contact contact;
+        for(int index=0;index<contactList.size();index++){
+            contact=contactList.get(index);
+            if(contact.getName().equalsIgnoreCase(nameOrContactNumber) || (contact.getContactNumber().equalsIgnoreCase(nameOrContactNumber))){
+                contactFoundIndex=index;
+                break;
+            }
+        }
+        if(contactFoundIndex==-1){
+            System.err.println("Contact not found!!");
+        }
+        else{
+            contact = contactList.get(contactFoundIndex);
+            System.out.println(contact);
+        }
+    }
+
+    public void updateContact(String nameOrContactNumber, Contact updatedContactInfo){
+        int contactFoundIndex=-1;
+        Contact contact;
+        for(int index=0;index<contactList.size();index++){
+            contact=contactList.get(index);
+            if(contact.getName().equalsIgnoreCase(nameOrContactNumber) || (contact.getContactNumber().equalsIgnoreCase(nameOrContactNumber))){
+                contactFoundIndex=index;
+                break;
+            }
+        }
+        if(contactFoundIndex==-1){
+            System.err.println("Contact not found!!");
+        }
+        else{
+            contactList.set(contactFoundIndex,updatedContactInfo);
+            System.out.println("Contact added successfully.!!");
+
+        }
+    }
+
+    public void removeContact(String nameOrContactNumber){
+        int contactFoundIndex=-1;
+        Contact contact;
+        for(int index=0;index<contactList.size();index++){
+            contact=contactList.get(index);
+            if(contact.getName().equalsIgnoreCase(nameOrContactNumber) || (contact.getContactNumber().equalsIgnoreCase(nameOrContactNumber))){
+                contactFoundIndex=index;
+                break;
+            }
+        }
+        if(contactFoundIndex==-1){
+            System.err.println("Contact not found!!");
+        }
+        else{
+            contactList.remove(contactFoundIndex);
+            System.out.println("Contact Deleted successfully.!!");
+        }
     }
 }
