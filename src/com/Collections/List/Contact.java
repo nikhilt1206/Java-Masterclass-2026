@@ -5,8 +5,10 @@ public class Contact {
     private String contactNumber;
 
     public Contact(String name, String contactNumber) {
-        this.name = name;
-        this.contactNumber = contactNumber;
+        setName(name);
+        setContactNumber(contactNumber);
+        //this.name = name;
+        //this.contactNumber = contactNumber;
     }
 
     public String getName() {

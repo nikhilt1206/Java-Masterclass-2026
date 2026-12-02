@@ -4,7 +4,7 @@ import java.util.ArrayList;
 
 public class ContactRunner {
     public static void main(String[] args){
-        Contact contactOne = new Contact("Nikhil","9786234523");
+        Contact contactOne = new Contact("Nikhil","9786234543");
         Contact contactTwo = new Contact("Rola","9786234323");
         Contact contactThree = new Contact("Simmi","9736234523");
         //We need more than one contact
@@ -39,8 +39,8 @@ public class ContactRunner {
                 break;
             }
         }
-        System.out.println("Contact Found at : "+contactIndex);
-        if(contactIndex!=-1){ //if contact is found and we want to update it
+        System.out.println("Contact Found at : "+contactToRemoveIndex);
+        if(contactToRemoveIndex!=-1){ //if contact is found and we want to update it
             al.remove(contactToRemoveIndex);
         }
         al.forEach(System.out::println);

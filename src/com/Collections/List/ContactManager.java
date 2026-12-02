@@ -80,6 +80,7 @@ public class ContactManager {
         else{
             contactList.remove(contactFoundIndex);
             System.out.println("Contact Deleted successfully.!!");
+
         }
     }
 }
